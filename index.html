@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Come Wrestle story check</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, personal: a thank-you and a request
+   IDEA a galley proof of the book sent to the guest, with a sign-off slip clipped to it
+   PICTURE their own passage set as a printed book page
+   COLOUR white paper, near-black ink, deep mat blue band, singlet red accent
+   TYPE Oswald (wrestling poster lettering) + Source Serif 4 for the book text, Inter for the form
+   LAYOUT laptop: page left, slip right and sticky; phone: header, page, slip */
+:root{color-scheme:light dark;--bg:light-dark(#eef1f6,#0d1320);--paper:light-dark(#ffffff,#161e2e);--ink:light-dark(#141821,#e9edf4);--soft:light-dark(#4a5263,#aab3c4);--line:light-dark(#d7dce6,#2b3549);--band:#0f2a5c;--red:light-dark(#c8102e,#ff5a6e);--field:light-dark(#ffffff,#0f1626)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{background:var(--band);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:30px}
+.wrap{max-width:1180px;margin:0 auto}
+.book{font:700 clamp(34px,5vw,52px)/1.02 Oswald,Impact,sans-serif;letter-spacing:.01em;margin:0}
+.book span{color:#ff6b7d}
+.sub{margin:8px 0 0;font-size:17px;color:#d6def0;max-width:60ch}
+main{padding-block:28px 56px}
+.grid{display:grid;gap:28px;align-items:start}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}.slip{position:sticky;top:16px}}
+.hello{font-size:18px;margin:0 0 18px;max-width:62ch}
+.hello b{font-weight:600}
+.sheet{background:var(--paper);border:1px solid var(--line);border-radius:4px;box-shadow:0 1px 0 var(--line),0 10px 24px -18px rgba(0,0,0,.35);padding:clamp(22px,4vw,48px)}
+.part+.part{margin-top:40px;padding-top:32px;border-top:1px solid var(--line)}
+.chap{font:500 14px/1.2 Oswald,sans-serif;letter-spacing:.06em;color:var(--red);margin:0}
+.ctitle{font:700 24px/1.15 Oswald,sans-serif;margin:4px 0 0}
+.sec{font:600 20px/1.3 "Source Serif 4",Georgia,serif;margin:20px 0 10px}
+.txt p{font:400 18px/1.65 "Source Serif 4",Georgia,serif;margin:0 0 14px;max-width:66ch}
+.gap{text-align:center;color:var(--soft);letter-spacing:.4em;margin:6px 0 16px}
+.note{font-size:14px;color:var(--soft);margin:18px 0 0}
+.slip{background:var(--paper);border:1px solid var(--line);border-top:5px solid var(--red);border-radius:4px;padding:22px}
+.slip h2{font:700 24px/1.15 Oswald,sans-serif;margin:0 0 4px}
+.slip .lead{margin:0 0 16px;color:var(--soft);font-size:15px}
+fieldset{border:0;margin:0 0 16px;padding:0}
+legend,label.l{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:6px;margin-bottom:8px;cursor:pointer;background:var(--field)}
+.opt input{margin-top:4px;accent-color:var(--red);width:18px;height:18px;flex:none}
+.opt:has(input:checked){border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+input[type=text],textarea{width:100%;font:16px/1.4 Inter,system-ui,sans-serif;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
+textarea{min-height:92px;resize:vertical}
+input:focus-visible,textarea:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid color-mix(in srgb,var(--red) 55%,transparent);outline-offset:2px}
+.f{margin-bottom:14px}
+.chk{display:flex;gap:10px;align-items:center;font-size:15px;margin-bottom:18px}
+.chk input{width:18px;height:18px;accent-color:var(--red)}
+.btns{display:grid;gap:10px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:6px;font:600 16px/1 Inter,sans-serif;text-decoration:none;border:0;cursor:pointer;padding:0 16px}
+.btn.p{background:var(--red);color:#fff}
+.btn.s{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:hover{filter:brightness(1.08)}
+.btn[aria-disabled=true]{opacity:.45;pointer-events:none}
+.contact{font-size:14px;color:var(--soft);margin:12px 0 0}
+.contact b{color:var(--ink);font-weight:600;white-space:nowrap}
+.msg{font-size:14px;margin:10px 0 0;color:var(--soft)}
+.lock{max-width:560px}
+.lock h2{font:700 30px/1.1 Oswald,sans-serif;margin:0 0 8px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row input{flex:1 1 200px;letter-spacing:.08em}
+.err{color:var(--red);font-size:15px;min-height:1.4em;margin:8px 0 0}
+footer{font-size:13px;color:var(--soft);padding-bottom:32px}
+</style>
+</head>
+<body>
+
+
+<header class="pad"><div class="wrap">
+  <h1 class="book">Come Wrestle <span>·</span> your story</h1>
+  <p class="sub">True Stories of How Wrestling Changes Lives, from the Ward Wrestling Live podcast, by Dan Ward</p>
+</div></header>
+
+<main class="pad"><div class="wrap">
+  <section id="lock" class="lock">
+    <h2>Open your part of the book</h2>
+    <p>Use the link Dan sent you, or type the code from his message.</p>
+    <form id="codeForm" class="row" autocomplete="off">
+      <input id="code" type="text" inputmode="text" placeholder="12-letter code" aria-label="Your code" maxlength="20">
+      <button class="btn p" type="submit">Open</button>
+    </form>
+    <p class="err" id="err" role="alert"></p>
+  </section>
+
+  <section id="story" hidden>
+    <p class="hello" id="hello"></p>
+    <div class="grid">
+      <article class="sheet" id="sheet" aria-label="Where you appear in the book"></article>
+      <aside class="slip" aria-labelledby="slipH">
+        <h2 id="slipH">Your sign-off</h2>
+        <p class="lead">A few quick answers. Nothing is sent until you tap a button below.</p>
+        <fieldset>
+          <legend>Can Dan include this in the book?</legend>
+          <label class="opt"><input type="radio" name="ok" id="ok1" value="Yes, use it as written"><span>Yes, use it as written</span></label>
+          <label class="opt"><input type="radio" name="ok" id="ok2" value="Yes, with the changes below"><span>Yes, with the changes below</span></label>
+          <label class="opt"><input type="radio" name="ok" id="ok3" value="Please leave me out"><span>Please leave me out</span></label>
+        </fieldset>
+        <div class="f"><label class="l" for="changes">Anything wrong, or that you'd change or leave out?</label><textarea id="changes" placeholder="Wrong dates, names, results, anything you'd rather not include"></textarea></div>
+        <div class="f"><label class="l" for="nameas">How should your name and school or title appear?</label><input type="text" id="nameas" placeholder="e.g. Head coach, Life University"></div>
+        <div class="f"><label class="l" for="wins">What have you accomplished since we talked?</label><textarea id="wins" placeholder="Titles, placings, All-American, college, coaching jobs, a new program, a degree, military service, family news you'd like in the book"></textarea></div>
+        <div class="f"><label class="l" for="add">Anything else to add?</label><textarea id="add" placeholder="Where you are now, what wrestling did for you, anything I missed"></textarea></div>
+        <label class="chk"><input type="checkbox" id="photo"> I have a photo Dan can use</label>
+        <div class="btns">
+          <a class="btn p" id="sms" href="#" aria-disabled="true">Text my answers to Dan</a>
+          <a class="btn s" id="mail" href="#" aria-disabled="true">Email my answers to Dan</a>
+          <button class="btn s" id="copy" type="button" disabled>Copy my answers</button>
+        </div>
+        <p class="msg" id="msg">Pick an answer above to turn on the buttons.</p>
+        <p class="contact">If a button doesn't open your app, copy your answers and send them to <b>407-414-1137</b> or <b>dan@wardwrestling.com</b>.</p>
+      </aside>
+    </div>
+  </section>
+</div></main>
+<footer class="pad"><div class="wrap">Ward Wrestling Live · This link opens only your part of the book. Please don't share it.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+let me=null,data=null;
+const enc=new TextEncoder();
+const hex=b=>[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const clean=s=>(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+async function load(){
+  if(data) return data;
+  const r=await fetch('data.json'); if(!r.ok) throw new Error('load');
+  data=await r.json(); return data;
+}
+async function open(code){
+  const t=clean(code); if(t.length<10) return false;
+  const rows=await load();
+  const id=hex(await crypto.subtle.digest('SHA-256',enc.encode('cw-id:'+t))).slice(0,20);
+  const row=rows.find(x=>x[0]===id); if(!row) return false;
+  const kb=await crypto.subtle.digest('SHA-256',enc.encode('cw-key:'+t));
+  const key=await crypto.subtle.importKey('raw',kb,'AES-GCM',false,['decrypt']);
+  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(row[1])},key,b64(row[2]));
+  me=JSON.parse(new TextDecoder().decode(pt)); show(); return true;
+}
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function show(){
+  $('lock').hidden=true; $('story').hidden=false;
+  const h=$('hello'); h.textContent='';
+  h.append('Hey ',el('b',null,me.name),'. Thanks for being on Ward Wrestling Live. Your story is in my book, and I’d love to keep it there. Here’s exactly how it reads right now. Please read it, let me know if it’s OK, and tell me what you’ve accomplished since we talked so I can add it. — Dan');
+  const sh=$('sheet'); sh.textContent='';
+  let last=null;
+  me.parts.forEach(p=>{
+    const sameCh=last&&last.ch===p.ch;
+    const box=sameCh?last.box:el('section','part');
+    if(!sameCh){
+      box.append(el('p','chap',p.ch.toUpperCase()));
+      if(p.title) box.append(el('h2','ctitle',p.title));
+      sh.append(box);
+    }
+    if(p.sec) box.append(el('h3','sec',p.sec));
+    const tx=el('div','txt');
+    if(p.start>0) tx.append(el('p','gap','…'));
+    p.paras.forEach(x=>tx.append(el('p',null,x)));
+    if(p.end_<p.total-1) tx.append(el('p','gap','…'));
+    box.append(tx);
+    last={ch:p.ch,box};
+  });
+  sh.append(el('p','note','“…” marks where the book continues with other people’s stories. If you were under 18 when we talked, please have a parent read this with you.'));
+  update();
+}
+function body(){
+  const ok=(document.querySelector('input[name=ok]:checked')||{}).value||'';
+  const L=['Come Wrestle reply: '+me.guest+' (code '+me.code+')','OK to include: '+ok];
+  const c=$('changes').value.trim(),n=$('nameas').value.trim(),w=$('wins').value.trim(),a=$('add').value.trim();
+  if(c)L.push('Changes: '+c);
+  if(n)L.push('Name/school/title: '+n);
+  if(w)L.push('Since we talked: '+w);
+  if(a)L.push('To add: '+a);
+  L.push('Photo: '+($('photo').checked?'Yes, I have one to send':'No'));
+  return {ok,text:L.join('\n')};
+}
+function update(){
+  if(!me) return;
+  const {ok,text}=body();
+  const on=!!ok;
+  $('sms').href=on?'sms:+14074141137?&body='+encodeURIComponent(text):'#';
+  $('mail').href=on?'mailto:dan@wardwrestling.com?subject='+encodeURIComponent('Come Wrestle reply: '+me.guest)+'&body='+encodeURIComponent(text):'#';
+  $('sms').setAttribute('aria-disabled',String(!on));$('mail').setAttribute('aria-disabled',String(!on));
+  $('copy').disabled=!on;
+  $('msg').textContent=on?'Your text or email app will open with your answers filled in. Just hit send.':'Pick an answer above to turn on the buttons.';
+}
+document.addEventListener('input',update);document.addEventListener('change',update);
+$('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(body().text);$('msg').textContent='Copied. Paste it into a text or email to Dan.'}
+  catch(e){$('msg').textContent='Couldn’t copy here. Please type your answers into a text to 407-414-1137.'}
+});
+$('codeForm').addEventListener('submit',async e=>{
+  e.preventDefault();$('err').textContent='';
+  try{ if(!(await open($('code').value))) $('err').textContent='That code didn’t match. Check it against Dan’s message.'; }
+  catch(x){$('err').textContent='Something went wrong opening your story. Please try again.'}
+});
+async function fromHash(){
+  const t=location.hash.slice(1);
+  if(t){ try{ if(!(await open(t))) $('err').textContent='This link didn’t open a story. Type the code from Dan’s message instead.'; }catch(x){$('err').textContent='Something went wrong opening your story. Please try again.'} }
+}
+window.addEventListener('hashchange',fromHash);
+fromHash();
+}
+</script>
+
+</body>
+</html>
